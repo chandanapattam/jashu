@@ -1,0 +1,55 @@
+
+body {
+    background: linear-gradient(135deg, pink, lavender);
+    font-family: Arial;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.game-box {
+    background: white;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px gray;
+}
+
+h1 {
+    color: deeppink;
+}
+
+h2 {
+    color: purple;
+}
+
+#level {
+    color: blue;
+    font-size: 20px;
+}
+
+#question {
+    color: #e60073;
+    font-size: 23px;
+}
+
+button {
+    background: deeppink;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    margin: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: purple;
+    transform: scale(1.1);
+}
+
+#result {
+    color: purple;
+    font-size: 20px;
+}
